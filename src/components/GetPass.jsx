@@ -95,7 +95,7 @@ async function askServer(body) {
   } catch { return { ok: false, error: "Could not reach the pass server. Check your internet and try again." }; }
   finally { clearTimeout(t); }
 }
-const ID_OK = /^UU(?:\d{9}|-?PG\d{6,7})$/;
+const ID_OK = /^UU(?:\d{9}|-?PG\d{6,7}|2410)$/;   // UU2410: the one demo/test pass
 
 /* ---------- live camera: the face goes in the oval / the ID card in the frame, the photo is cropped to it ---------- */
 const CAM = {

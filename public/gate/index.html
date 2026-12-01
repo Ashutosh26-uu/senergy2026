@@ -445,7 +445,7 @@ async function handle(text, manual, confirmed) {
   let id, qr = null;
   if (manual) {
     id = text.trim().toUpperCase();
-    if (!/^UU(?:\d{9}|-?PG\d{6,7})$/.test(id)) return result("bad", "NOT AN ID", "IDs look like UU26XXXXXXX or UU-PG230001.", null, "");
+    if (!/^UU(?:\d{9}|-?PG\d{6,7}|2410)$/.test(id)) return result("bad", "NOT AN ID", "IDs look like UU26XXXXXXX or UU-PG230001.", null, "");
   } else {
     const v = await verifyPass(text);
     if (v.bad) { refused(); addLog("bad", "Invalid QR"); return result("bad", "INVALID PASS", v.bad, null, "Do not allow entry."); }
