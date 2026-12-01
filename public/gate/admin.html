@@ -157,7 +157,8 @@
 import { api, packSetup, esc } from "./common.js";
 const $ = id => document.getElementById(id);
 const gatePage = new URL("./", location.href).href;
-let url = localStorage.getItem("synergy-admin-url") || "", session = sessionStorage.getItem("synergy-admin-session") || "";
+const DEFAULT_SERVER = "https://script.google.com/macros/s/AKfycbzWIFzj2mr0aExRf6cgs_SWCBz5y1MabjsmO4-T8L-EFk8eWC10CrSA6giBxqIWMloN0A/exec";   // same server the website uses
+let url = localStorage.getItem("synergy-admin-url") || DEFAULT_SERVER, session = sessionStorage.getItem("synergy-admin-session") || "";
 
 async function call(action, body = {}, t) {
   const r = await api(url, { action, session, ...body }, t);

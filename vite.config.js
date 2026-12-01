@@ -1,9 +1,10 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// GitHub Pages serves the site from /senergy2026/. Bundles go to /static so they never mix with public/assets.
+// Relative paths: the same build works on GitHub Pages (/senergy2026/), at the root of a college domain, or in any folder.
+// Bundles go to /static so they never mix with public/assets.
 export default defineConfig({
-  base: "/senergy2026/",
+  base: "./",
   plugins: [react()],
   build: {
     assetsDir: "static",

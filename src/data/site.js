@@ -8,7 +8,7 @@ export const FEST = {
   dateLabel: "5–6 December 2026",
 };
 
-// relative asset path: works on localhost and under /senergy2026/ on GitHub Pages
+// relative asset path: works on localhost, on GitHub Pages and on any other domain or folder
 export const A = path => `${import.meta.env.BASE_URL}assets/${path}`;
 
 // gate server (Google Apps Script web app): students download their own pass from it
